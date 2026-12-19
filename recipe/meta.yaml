@@ -3,7 +3,7 @@
 
 package:
   name: r-mipfp
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: 2a17f5256581916ebb553ca9c12ea0f532deb542a2d938d5cf4f80789fda8cc0
 
 build:
-  number: 0
+  number: 1
   noarch: generic
   rpaths:
     - lib/R/lib/
